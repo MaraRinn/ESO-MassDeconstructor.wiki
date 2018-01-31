@@ -2,6 +2,8 @@
 
 ## Release Checking
 
+1. Make sure all updates are present in master
+1. Branch from master for release testing
 1. Version number in MassDeconstructor.txt
 1. Version number in MassDeconstructor.lua
 1. (Have lots of junk in inventory & bank)
@@ -13,4 +15,7 @@
 1. Turn on deconstruct from bank
 1. Mass deconstruct
 1. Verify that locked and marked items remain in inventory and bank
-
+1. Create pull request for release
+1. Pull back to master
+1. Create archive using `zip -r MassDeconstructor/MassDeconstructor.X.X.zip MassDeconstructor/*.{txt,lua,xml}  MassDeconstructor/lib`
+1. Upload archive to ESOUI
