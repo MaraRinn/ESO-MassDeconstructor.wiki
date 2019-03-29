@@ -24,3 +24,4 @@
 1. Pull back to master
 1. Create archive using `zip -r MassDeconstructor/MassDeconstructor.X.X.zip MassDeconstructor/*.{txt,lua,xml}  MassDeconstructor/lib`
 1. Upload archive to ESOUI
+1. Notify via Discord channel
