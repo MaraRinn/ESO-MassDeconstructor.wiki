@@ -5,6 +5,7 @@
 1. Make sure all updates are present in master
 1. Branch from master for release testing
 1. API version in MassDeconstructor.txt (check with [ESOUI API version](https://wiki.esoui.com/APIVersion))
+1. Check current AddOn version number at [ESOUI](https://www.esoui.com/downloads/info1118-MassDeconstructor.html)
 1. Version number in MassDeconstructor.txt
 1. Version number in MassDeconstructor.lua
 1. (Have lots of junk in inventory & bank)
